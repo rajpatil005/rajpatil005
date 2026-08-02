@@ -51,8 +51,6 @@ MERN · FastAPI · LangChain · LLM APIs
 </tr>
 </table>
 
----
-
 ## Technology
 
 <p align="center">
