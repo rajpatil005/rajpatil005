@@ -1,8 +1,5 @@
 <h1 align="center">RAJ PATIL</h1>
-
-<p align="center">
-Building scalable web applications and exploring AI-powered solutions.
-</p>
+<h3 align="center">Full Stack Developer building scalable web applications and AI-powered solutions.</h3>
 
 ## About
 
