@@ -1,4 +1,4 @@
-<h1 align="center">Raj Patil</h1>
+<h1 align="center">RAJ PATIL</h1>
 
 <p align="center">
 Building scalable web applications and exploring AI-powered solutions.
@@ -55,34 +55,6 @@ MERN · FastAPI · LangChain · LLM APIs
 <a href="YOUR_BUS_LINK">Live Demo</a>
 &nbsp; | &nbsp;
 <a href="YOUR_BUS_GITHUB">GitHub</a>
-</p>
-
-</td>
-
-</tr>
-</table>
-
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">AI Resume Analyzer</h3>
-
-<p align="center">
-AI-based resume analysis platform providing skill insights and recommendations.
-</p>
-
-<p align="center">
-<b>Stack:</b><br>
-React · Python · AI APIs
-</p>
-
-<p align="center">
-<a href="YOUR_RESUME_LINK">Live Demo</a>
-&nbsp; | &nbsp;
-<a href="YOUR_RESUME_GITHUB">GitHub</a>
 </p>
 
 </td>
