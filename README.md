@@ -4,13 +4,9 @@
 Building scalable web applications and exploring AI-powered solutions.
 </p>
 
----
-
 ## About
 
 Computer Science Engineering student focused on full-stack development, backend architecture, and AI integrations.
-
----
 
 ## Projects
 
@@ -31,9 +27,9 @@ Next.js · TypeScript · Node.js · MongoDB · Socket.IO
 </p>
 
 <p align="center">
-<a href="YOUR_TASKORA_LINK">Live Demo</a>
+<a href="https://taskora-rose.vercel.app/">Live Demo</a>
 &nbsp; | &nbsp;
-<a href="YOUR_TASKORA_GITHUB">GitHub</a>
+<a href="https://github.com/rajpatil005/taskora">GitHub</a>
 </p>
 
 </td>
@@ -52,9 +48,9 @@ MERN · FastAPI · LangChain · LLM APIs
 </p>
 
 <p align="center">
-<a href="YOUR_BUS_LINK">Live Demo</a>
+<a href="https://public-transport-tracking-steel.vercel.app/">Live Demo</a>
 &nbsp; | &nbsp;
-<a href="YOUR_BUS_GITHUB">GitHub</a>
+<a href="https://github.com/rajpatil005/public-transport-tracking-mern">GitHub</a>
 </p>
 
 </td>
@@ -75,11 +71,11 @@ MERN · FastAPI · LangChain · LLM APIs
 ## GitHub Activity
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rajpatil005&show_icons=true&hide_border=true&theme=transparent"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rajpatil005&hide_border=true&theme=transparent"/>
 </p>
 
 ---
