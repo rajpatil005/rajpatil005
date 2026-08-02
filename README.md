@@ -1,10 +1,6 @@
 <h1 align="center">RAJ PATIL</h1>
 <h3 align="center">Full Stack Developer building scalable web applications and AI-powered solutions.</h3>
 
-## About
-
-Computer Science Engineering student focused on full-stack development, backend architecture, and AI integrations.
-
 ## Projects
 
 <table>
