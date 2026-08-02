@@ -65,14 +65,6 @@ MERN · FastAPI · LangChain · LLM APIs
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=rajpatil005&show_icons=true&hide_border=true&theme=tokyonight" />
-</p>
-
----
-
 <p align="center">
 <a href="https://www.linkedin.com/in/raj-patil-cse/">LinkedIn</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
