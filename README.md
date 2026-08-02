@@ -1,13 +1,7 @@
 <h1 align="center">Raj Patil</h1>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=22&duration=3000&pause=800&color=555555&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+Application+Builder" />
-  </a>
-</p>
-
-<p align="center">
-  Building scalable web applications and exploring AI-powered solutions.
+Building scalable web applications and exploring AI-powered solutions.
 </p>
 
 ---
@@ -16,34 +10,85 @@
 
 Computer Science Engineering student focused on full-stack development, backend architecture, and AI integrations.
 
-**Currently working with**
-
-```
-React.js | Next.js | TypeScript
-Node.js | Express.js | MongoDB
-Python | FastAPI | LangChain
-```
-
 ---
 
-## Selected Projects
+## Projects
 
-### Taskora
-Full-stack task marketplace platform featuring authentication, real-time communication, and scalable backend services.
+<table>
+<tr>
 
-**Stack:** Next.js · TypeScript · Node.js · MongoDB · Socket.IO
+<td width="50%" valign="top">
 
+<h3 align="center">Taskora</h3>
 
-### AI Smart Bus Tracker
+<p align="center">
+Full-stack task marketplace platform with authentication, real-time communication, and scalable backend services.
+</p>
+
+<p align="center">
+<b>Stack:</b><br>
+Next.js · TypeScript · Node.js · MongoDB · Socket.IO
+</p>
+
+<p align="center">
+<a href="YOUR_TASKORA_LINK">Live Demo</a>
+&nbsp; | &nbsp;
+<a href="YOUR_TASKORA_GITHUB">GitHub</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">AI Smart Bus Tracker</h3>
+
+<p align="center">
 Intelligent transportation system with tracking, ETA prediction, and AI chatbot assistance.
+</p>
 
-**Stack:** MERN · FastAPI · LangChain · LLM APIs
+<p align="center">
+<b>Stack:</b><br>
+MERN · FastAPI · LangChain · LLM APIs
+</p>
+
+<p align="center">
+<a href="YOUR_BUS_LINK">Live Demo</a>
+&nbsp; | &nbsp;
+<a href="YOUR_BUS_GITHUB">GitHub</a>
+</p>
+
+</td>
+
+</tr>
+</table>
 
 
-### AI Resume Analyzer
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+<h3 align="center">AI Resume Analyzer</h3>
+
+<p align="center">
 AI-based resume analysis platform providing skill insights and recommendations.
+</p>
 
-**Stack:** React · Python · AI APIs
+<p align="center">
+<b>Stack:</b><br>
+React · Python · AI APIs
+</p>
+
+<p align="center">
+<a href="YOUR_RESUME_LINK">Live Demo</a>
+&nbsp; | &nbsp;
+<a href="YOUR_RESUME_GITHUB">GitHub</a>
+</p>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
@@ -67,17 +112,10 @@ AI-based resume analysis platform providing skill insights and recommendations.
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
 <p align="center">
 <a href="https://www.linkedin.com/in/raj-patil-cse/">LinkedIn</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
 <a href="https://portfolio-mocha-gamma-p4ygqr0dmp.vercel.app/">Portfolio</a>
 &nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://leetcode.com/u/RajvardhanPatil3035/">Leetcode</a>
 </p>
